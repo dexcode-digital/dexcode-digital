@@ -1,16 +1,83 @@
-## Hi there 👋
+# 👋 Welcome to DEXCODE Digital Solutions
 
-<!--
-**dexcode-digital/dexcode-digital** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Building Digital Solutions That Work.
 
-Here are some ideas to get you started:
+We are DEXCODE Digital Solutions, a technology-driven brand focused on developing modern websites, web applications and practical business technology solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+We transform ideas into functional digital products that help businesses operate efficiently and grow.
+
+---
+
+## 💻 What We Do
+
+- 🌐 Website Development
+- 🛒 E-commerce Solutions
+- ⚙️ Custom Web Applications
+- 📊 Business Management Systems
+- 💰 Financial Dashboards
+- 🔧 Website Maintenance
+
+---
+
+## 🛠️ Technologies & Tools
+
+**Web Development**
+- HTML5
+- CSS3
+- JavaScript
+
+**Application Development**
+- Flutter
+- Dart
+
+**Backend & Database**
+- Firebase
+- SQLite
+
+**Development Tools**
+- Visual Studio Code
+- Git
+- GitHub
+
+---
+
+## 🚀 Featured Projects
+
+### 1. FinancePro
+A financial dashboard designed to help users manage balances, transactions and financial records.
+
+Technologies: HTML, CSS, JavaScript, Firebase.
+
+### 2. Forex Toolkit
+A trading utility application featuring position sizing, pip calculations, risk-to-reward analysis and trade journaling.
+
+Technologies: Flutter, Dart.
+
+### 3. Business Journal
+A business management application designed to simplify sales tracking, shop management and daily business records.
+
+Technologies: Flutter, Database.
+
+---
+
+## 🎯 Our Mission
+
+To deliver innovative, reliable and user-friendly digital solutions that solve real business problems.
+
+---
+
+## 📬 Let's Connect
+
+**DEXCODE Digital Solutions**
+
+🌐 Website: https://dexcode.site
+
+📧 Email: dexcodedigitalsolutions@gmail.com
+
+📱 WhatsApp: +2348137229353
+
+---
+
+### Build. Deploy. Grow.
+
+© 2026 DEXCODE Digital Solutions. All Rights Reserved.
