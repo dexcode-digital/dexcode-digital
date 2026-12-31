@@ -44,16 +44,19 @@ We transform ideas into functional digital products that help businesses operate
 ## 🚀 Featured Projects
 
 ### 1. FinancePro
+<img src="financepro.webp" width="500">
 A financial dashboard designed to help users manage balances, transactions and financial records.
 
 Technologies: HTML, CSS, JavaScript, Firebase.
 
 ### 2. Forex Toolkit
+<img src="forex-toolkit.webp" width="500">
 A trading utility application featuring position sizing, pip calculations, risk-to-reward analysis and trade journaling.
 
 Technologies: Flutter, Dart.
 
 ### 3. Business Journal
+<img src="business-journal.webp" width="500">
 A business management application designed to simplify sales tracking, shop management and daily business records.
 
 Technologies: Flutter, Database.
